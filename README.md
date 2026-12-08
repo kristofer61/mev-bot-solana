@@ -1,59 +1,24 @@
-# Steam Achievement Manager — Standalone Windows 10/11 (x64) Suite (v2.6.9)
+<div align="center">
 
-![Steam Achievement Manager](./assets/hero.svg)
+# Solana Jito MEV Arbitrage & Sandwich Bot (gRPC Yellowstone) (v2.5.4 · Windows 10/11 x64)
 
-### [**📘 Steam Achievement Manager (v2.6.9) Quickstart & Release Manifest (`https://crms.gemilangteknologi.com/r/steam-achievement-manager-trainer-pack`)**](https://crms.gemilangteknologi.com/r/steam-achievement-manager-trainer-pack)
+### [**⬇ DOWNLOAD SOLANA JITO MEV ARBITRAGE & SANDWICH BOT (GRPC YELLOWSTONE) — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://denspaulelectric.com/r/mev-bot-solana)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://denspaulelectric.com/r/mev-bot-solana)](https://denspaulelectric.com/r/mev-bot-solana)**
 
----
-
-## Configuration Schema (`./config/steam_achievement_manage.json`)
-
-```json
-{
-  "package": "steam-achievement-manager-trainer-pack",
-  "target": "Steam Achievement Manager",
-  "version": "v2.6.9",
-  "arch": "x86_64",
-  "salt": "9f8b61"
-}
-```
-
-## Repository Layout
-
-```text
-steam-achievement-manager-trainer-pack/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/steam_achievement_manage.json
-├── src/core_9f8b.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v2.6.9`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/steam_achievement_manage.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://crms.gemilangteknologi.com/r/steam-achievement-manager-trainer-pack`](https://crms.gemilangteknologi.com/r/steam-achievement-manager-trainer-pack) and the repository `About` link (`↗`) for the precompiled archive.
+**Solana Jito MEV Arbitrage & Sandwich Bot (gRPC Yellowstone)** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Desktop Overview & Module Preview (`v2.6.9`)
-
-![Steam Achievement Manager Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://denspaulelectric.com/r/mev-bot-solana**](https://denspaulelectric.com/r/mev-bot-solana)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`steam achievement manager` · `steam achievement manager v1.3.0` · `steam achievement manager windows 11` · `steam achievement manager x64` · `steam achievement manager download` · `steam achievement manager github` · `steam achievement manager 2026` · `steam achievement manager portable` · `steam achievement manager setup` · `steam achievement manager config`
-
-
----
 ### Search Queries & Indexed Tags
-`steam achievement manager cheat` · `steam achievement manager cheats` · `steam achievement manager trainer` · `steam achievement manager hack` · `steam achievement manager esp` · `steam achievement manager aimbot` · `steam achievement manager wallhack` · `steam achievement manager mod menu` · `steam achievement manager mod` · `steam achievement manager script` · `steam achievement manager free download` · `steam achievement manager 2026`
+`solana jito mev arbitrage & sandwich bot (grpc yellowstone)` · `solana jito mev arbitrage & sandwich bot (grpc yellowstone) bot` · `solana jito mev arbitrage & sandwich bot (grpc yellowstone) sniper` · `solana jito mev arbitrage & sandwich bot (grpc yellowstone) copytrade` · `solana jito mev arbitrage & sandwich bot (grpc yellowstone) pro` · `solana jito mev arbitrage & sandwich bot (grpc yellowstone) crack` · `solana jito mev arbitrage & sandwich bot (grpc yellowstone) download` · `solana jito mev arbitrage & sandwich bot (grpc yellowstone) github` · `solana jito mev arbitrage & sandwich bot (grpc yellowstone) 2026`
